@@ -1,6 +1,6 @@
 # Java HW: Number to Text Converter (Kyrgyz)
 
-- Presentation: ADD LINK
+- Presentation: https://1drv.ms/p/c/76a23748d626630f/IQDSw70CQZw6TaeVKyBkD0x7AWB92ia7mT8OHJSOy9ysf0U?e=sw6aTt
 - Video: ADD LINK
 
 ## Overview
